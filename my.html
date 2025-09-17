@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>DIV Project</title>
+  <style>
+   body{
+     background-color: grey;
+   }
+  div {
+    border: 0.35px solid white;
+    border-radius:4px;
+    padding: 13px;
+    margin: 10px;
+  }
+  
+  #d1 {
+     background-color: white;
+    height: 4vh;
+    width: 85%;
+   }
+  .d2-holder, #d2, #d4, .d4-holder {
+    border: none;
+    padding: 0;
+  }
+  #d2, #d4 {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+  #d2-left {
+    display: block;
+    
+  }
+  .d2-holder {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+  
+  }
+  #d21, #d22, #d23, #d24, #d25, #d26 {
+    display: block;
+    height: 1.6vh;
+    width: 1.6vh;
+  }
+  #d3-holder {
+    display: flex;
+    flex: row;
+    justify-content: space-evenly;
+    border-radius:8px;
+    border:1.8px solid white;
+  }
+  #d31, #d32, #d33, #d34 {
+    display: block;
+    height: 1.6vh;
+    width: 1.6vh;
+  }
+  
+  #d41, #d42 {
+    height: 6vh;
+    width: 12vh;
+    margin-top: 0vh;
+  }
+  #d4-right {
+    width: 22vh;
+    height: 19vh;
+  }
+  /*colors*/
+  #d2-left{
+      background-color:green; 
+       }
+      #d21{
+         background-color:green; 
+      } 
+  #d22{
+      background-color:Red; 
+  }
+  #d23{
+      background-color: purple; 
+  }
+  #d24{
+      background-color:blue; 
+  }
+  #d25{
+      background-color:black; 
+  } 
+  #d26{
+      background-color:green;     
+  }
+  #d31{
+      background-color:Red; 
+  }
+  #d32{
+      background-color:blue; 
+  }
+  #d33{
+      background-color: yellow; 
+  }
+  #d34{
+      background-color:Red; 
+  }
+  #d41{
+      background-color:green; 
+  }
+  #d42{
+      background-color:black; 
+  }
+  #d4-right{
+      background-color:red; 
+  }
+  </style>
+</head>
+<body>
+  <div id="d1"></div>
+  <div id="d2">
+    <div id="d2-left"></div>
+    <div class="d2-holder">
+      <div id="d21"></div>
+      <div id="d22"></div>
+      <div id="d23"></div>
+
+      <div id="d24"></div>
+      <div id="d25"></div>
+      <div id="d26"></div>
+    </div>
+  </div>
+  <div id="d3-holder">
+    <div id="d31"></div>
+    <div id="d32"></div>
+    <div id="d33"></div>
+    <div id="d34"></div>
+  </div>
+  <div id="d4">
+    <div class="d4-holder">
+      <div id="d41"></div>
+      <div id="d42"></div>
+    </div>
+    <div id="d4-right"></div>
+  </div>
+  <!--HND/CSS/2024/0354<!
+</body>
+</html>
